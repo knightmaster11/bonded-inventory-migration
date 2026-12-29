@@ -11,7 +11,7 @@ npm run dev
 # App   http://localhost:5173
 ```
 
-The demo database is created and seeded on first start with four months of a garment factory's documents. `npm run reset` wipes it.
+Requires Node 22.12 or newer. The demo database is created and seeded on first start with four months of a garment factory's documents. `npm run reset` wipes it.
 
 ---
 
